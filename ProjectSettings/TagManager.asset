@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 2
   tags:
   - Bullet
+  - Projectile Shooter
+  - AnchorPoint
   layers:
   - Default
   - TransparentFX
