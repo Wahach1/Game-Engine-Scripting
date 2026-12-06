@@ -63,7 +63,16 @@ public class EnemyAI : MonoBehaviour
 
         if (currentHealth <= 0)
         {
-            Destroy(gameObject);
+            Die();
         }
+    }
+
+    void Die()
+    {
+        Debug.Log("Enemy has been defeated!");
+
+        GameManager.Instance.EndGame();
+
+        Destroy(gameObject);
     }
 }
